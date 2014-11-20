@@ -15,13 +15,13 @@ Cada ficha consta de 6 propiedades Arriba 1, Izquierda 2, Abajo 3, Derecha 4, Cr
  
 
 Tipo 1 (3+1 ficha madre):
-1. Ciudad
-2. Camino
-3. Campo
-4. Camino
-5. no
-6. no
-7. ninguna
+* 1 Ciudad
+* 2 Camino
+* 3 Campo
+* 4 Camino
+* 5 no
+* 6 no
+* 7 ninguna
  
 
 Y así seguiríamos con cada una de las piezas (lo que está entre paréntesis es el número de piezas que hay de ese tipo)
