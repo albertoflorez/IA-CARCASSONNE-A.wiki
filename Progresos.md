@@ -1,8 +1,6 @@
-Especificación de los elementos de la plataforma de juego (Definición de ficha, tablero, ficha de tablero,  ¿movimiento?...). Decidimos que como está muy relacionado con IU es necesario decidirlo en conjunto y planteamos reunirnos con ellos para acordarlo.
+**REUNIÓN GRUPO IA (13-nov-2014)**
 
-------------------------------------------------------------------------------------------------------
-
-REUNIÓN GRUPO IA (13-nov-2014)
+Especificación de los elementos del juego.
 
 Hemos estado diseñando una posible interfaz que sirva para controlar las fichas. 
 Necesitamos ponernos de acuerdo con IU a la hora de considerar las fichas.
@@ -34,7 +32,7 @@ Hemos preparado una reunión con los demás grupos el día 19-NOV-2014.
 
 -------------------------------------------------------------------------------------------------------
 
-REUNIÓN CON IU Y PL (19-NOV-2014)
+**REUNIÓN CON IU Y PL (19-NOV-2014)**
 
 En esta primera reunión hemos establecidos los límites lógicos entre grupos.
 
