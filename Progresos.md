@@ -17,13 +17,13 @@ Cada ficha consta de 6 propiedades Arriba 1, Izquierda 2, Abajo 3, Derecha 4, Cr
  
 
 Tipo 1 (3+1 ficha madre):
-1 Ciudad
-2 Camino
-3 Campo
-4 Camino
-5 no
-6 no
-7 ninguna
+* 1 Ciudad
+* 2 Camino
+* 3 Campo
+* 4 Camino
+* 5 no
+* 6 no
+* 7 ninguna
  
 
 Y así seguiríamos con cada una de las piezas (lo que está entre paréntesis es el número de piezas que hay de ese tipo)
@@ -40,11 +40,11 @@ En esta primera reunión hemos establecidos los límites lógicos entre grupos.
 
 Hemos llegado al acuerdo de que nosotros debemos proporcionar una interfaz que puedan usar ambos grupos.
 Dicha interfaz se encargará de las labores lógicas del juego: 
---Herramienta para poder colocar fichas en el tablero del juego (no tablero visual).
---Herramienta para tener control sobre las fichas que están en juego y las que han sido jugadas. 
---Herramienta para controlar los seguidores.
---Herramienta para poder comenzar una partida a partir de datos iniciales (para PL).
---Herramienta para poder devolver los datos de una partida (para PL).
+* Herramienta para poder colocar fichas en el tablero del juego (no tablero visual).
+* Herramienta para tener control sobre las fichas que están en juego y las que han sido jugadas. 
+* Herramienta para controlar los seguidores.
+* Herramienta para poder comenzar una partida a partir de datos iniciales (para PL).
+* Herramienta para poder devolver los datos de una partida (para PL).
 
 Hemos decidido al final que cada pieza se dividirá en 9 cuadrantes para poder diferenciarlas bien. Además ellos añadieron más atributos, aunque estos no nos servían a nosotros. Sólo son para poder definir el sprite.
 
