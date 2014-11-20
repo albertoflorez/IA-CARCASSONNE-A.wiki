@@ -1,3 +1,66 @@
 Especificación de los elementos de la plataforma de juego (Definición de ficha, tablero, ficha de tablero,  ¿movimiento?...). Decidimos que como está muy relacionado con IU es necesario decidirlo en conjunto y planteamos reunirnos con ellos para acordarlo.
----
 
+------------------------------------------------------------------------------------------------------
+
+REUNIÓN GRUPO IA (13-nov-2014)
+
+Hemos estado diseñando una posible interfaz que sirva para controlar las fichas. 
+Necesitamos ponernos de acuerdo con IU a la hora de considerar las fichas.
+
+Hemos definido los posibles tipos de piezas y se lo hemos enviado a IU.
+
+Lo que les hemos enviado es un documento donde se definen todas las piezas además de decirles cuantas piezas hay de cada tipo.
+
+Definición de una ficha del juego original:
+
+Cada ficha consta de 6 propiedades Arriba 1, Izquierda 2, Abajo 3, Derecha 4, Cruce de caminos 5, Monasterio 6, Escudo 7.
+ 
+
+Tipo 1 (3+1 ficha madre):
+1 Ciudad
+2 Camino
+3 Campo
+4 Camino
+5 no
+6 no
+7 ninguna
+ 
+
+Y así seguiríamos con cada una de las piezas (lo que está entre paréntesis es el número de piezas que hay de ese tipo)
+
+Hemos estado pensando en la idea de un tablero. Aunque no sabemos cómo considerar las posiciones (IU suponemos que les interesa las posiciones en el canvas pero quizás nosotros podamos hacer una traslación a otro sistema de referencia más fácil). 
+Hemos estado hablando sobre cómo hacer el recuento de puntos y vemos necesario el ir controlando la unión de piezas para conocer la formación de zonas en el mapa (caminos, ciudades, campos, monasterios). Coincidimos en que eso será más adelante. 
+Hemos preparado una reunión con los demás grupos el día 19-NOV-2014.
+
+-------------------------------------------------------------------------------------------------------
+
+REUNIÓN CON IU Y PL (19-NOV-2014)
+
+En esta primera reunión hemos establecidos los límites lógicos entre grupos.
+
+Hemos llegado al acuerdo de que nosotros debemos proporcionar una interfaz que puedan usar ambos grupos.
+Dicha interfaz se encargará de las labores lógicas del juego: 
+--Herramienta para poder colocar fichas en el tablero del juego (no tablero visual).
+--Herramienta para tener control sobre las fichas que están en juego y las que han sido jugadas. 
+--Herramienta para controlar los seguidores.
+--Herramienta para poder comenzar una partida a partir de datos iniciales (para PL).
+--Herramienta para poder devolver los datos de una partida (para PL).
+
+Hemos decidido al final que cada pieza se dividirá en 9 cuadrantes para poder diferenciarlas bien. Además ellos añadieron más atributos, aunque estos no nos servían a nosotros. Sólo son para poder definir el sprite.
+
+Hemos llegado a un acuerdo de la interfaz de ficha para poder utilizar los mismos atributos. 
+Nuestro esquema les sirvió.
+
+IU al inicio de la partida cargará las posibles piezas y serán accesibles para nuestra interfaz, a las que les pondremos los métodos necesarios para que nuestra interfaz sea llamada por cada ficha. 
+
+Hemos decidido que el trascurso del juego lo llevará el grupo de IU.
+Tanto los jugadores reales como la máquina verán nuestro código como una interfaz.
+La IA será un objeto jugador con sus propios métodos accesibles de la misma manera que cualquier objeto jugador.
+
+Los turnos no es algo nuestro. El turno se define como una iteración del proceso de juego propio a cada jugador. 
+IU implementará alguna manera de respetar el turno y de implementar un tiempo de turno (pasado éste se pasa el turno).
+
+Nosotros deberemos implementar un objeto tablero o algo similar que se actualice en cada turno, pero que sea independiente de cada turno. 
+Para el tablero hemos definido las posiciones con coordenadas y hemos decidido que el ancho de cada pieza será una unidad para que IU solo tenga que multiplicar por el ancho y alto a la escala deseada para pintarlo en el canvas. Es necesario que ellos al hablarnos de posiciones nos hablen con nuestro sistema de referencia para así nosotros no equivocarnos en la lógica (Indispensable para conocer las posibles posiciones de una pieza en el tablero).
+
+No hemos hablado todavía de lo de incluir una IA si el jugador se va. Lo consideraremos más adelante, cuando hayamos avanzado.
