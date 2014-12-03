@@ -4,13 +4,13 @@ En esta variable está el numero de tipos diferentes de fichas.
 var tipos=19;
 
 En el array "entrada" se recogen los datos de cada ficha particular. (entrada[0]=tipo 1, entrada[18]=tipo 19)
-Se agrupan en función del contenido de la ficha:
--ciudad con caminos
--ciudad con campo
--ciudad
--camino
--monasterios
--monasterio con caminos
+Se agrupan en función del contenido de la ficha:  
+- ciudad con caminos  
+- ciudad con campo  
+- ciudad  
+- camino  
+- monasterios  
+- monasterio con caminos  
 
 La estructura de datos de la ficha es:  
     
@@ -21,8 +21,8 @@ La estructura de datos de la ficha es:
     }
       
 Donde "dato" recoge el contenido de las divisiones de la ficha:  
--Las posiciones del array son, en orden: arriba-izquierda, arriba, arriba-derecha, derecha-arriba, derecha, derecha-abajo, abajo-derecha, abajo, abajo-izquierda, izquierda-abajo, izquerda, izquierda-arriba, centro.(de 0 a 12 en el array).  
--En cada posicion puede haber: c city(ciudad), r road(camino), f field(campo), m monastery(convento), x (cruce de caminos)
+- Las posiciones del array son, en orden: arriba-izquierda, arriba, arriba-derecha, derecha-arriba, derecha, derecha-abajo, abajo-derecha, abajo, abajo-izquierda, izquierda-abajo, izquerda, izquierda-arriba, centro.(de 0 a 12 en el array).  
+- En cada posicion puede haber: c city(ciudad), r road(camino), f field(campo), m monastery(convento), x (cruce de caminos)
 
 El "tipo" especifica el numero del sprite.  
 
