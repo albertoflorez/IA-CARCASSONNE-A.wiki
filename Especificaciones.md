@@ -13,15 +13,22 @@ Se agrupan en función del contenido de la ficha:
 -monasterio con caminos
 
 La estructura de datos de la ficha es:  
+    
     {  
         dato: ['c','c','c','f','r','f','f','f','f','f','r','f', 'r'],  
         tipo: 1,  
         cantidad:[4,0]  
-    }  
-Donde "dato" recoge el contenido de las divisiones de la ficha:
--Las posiciones del array son, en orden: arriba-izquierda, arriba, arriba-derecha, derecha-arriba, derecha, derecha-abajo, abajo-derecha, abajo, abajo-izquierda, izquierda-abajo, izquerda, izquierda-arriba, centro.(de 0 a 12 en el array).
+    }
+      
+Donde "dato" recoge el contenido de las divisiones de la ficha:  
+-Las posiciones del array son, en orden: arriba-izquierda, arriba, arriba-derecha, derecha-arriba, derecha, derecha-abajo, abajo-derecha, abajo, abajo-izquierda, izquierda-abajo, izquerda, izquierda-arriba, centro.(de 0 a 12 en el array).  
 -En cada posicion puede haber: c city(ciudad), r road(camino), f field(campo), m monastery(convento), x (cruce de caminos)
 
+El "tipo" especifica el numero del sprite.  
+
+La variable "cantidad" dice cuantas hay sin escudo y con escudo, en total la suma de ambas posiciones del array.  
+  
+  
 *************************** WORK IN PROGRESS *************************************************
 	 tipo (n de sprite), giro (0,1,2,3), escudo (t o f) default f, elegible (t o f) default t (puede sacarse del mazo)
 	//para aplicar un giro: pos=[posori+(3*giro)]mod 12	
