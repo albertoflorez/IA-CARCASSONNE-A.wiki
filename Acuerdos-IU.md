@@ -1,4 +1,4 @@
-# Ficha
+### Ficha
 Tenemos que comunicarnos para que funcione la aplicación:
 -Tipo de la ficha
 -Si está o no girada (y cuanto)
