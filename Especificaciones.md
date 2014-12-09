@@ -30,15 +30,3 @@ Donde "dato" recoge el contenido de las divisiones de la ficha:
 El "tipo" especifica el numero del sprite.  
 
 La variable "cantidad" dice cuantas hay sin escudo y con escudo, en total la suma de ambas posiciones del array.  
-  
-  
-
-
-********************** WORK IN PROGRESS **********************
-
-
-	 tipo (n de sprite), giro (0,1,2,3), escudo (t o f) default f, elegible (t o f) default t (puede sacarse del mazo)
-	//para aplicar un giro: pos=[posori+(3*giro)]mod 12	
-		//	ul 	u 	ur 	ru 	r 	rd 	dr 	d 	dl ld  	l 	lu 	c	tipo giro escudo elegible
-		//	0 	1 	2 	3	4 	5 	6 	7 	8	9	10	11	12
-
