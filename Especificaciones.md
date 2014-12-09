@@ -32,7 +32,11 @@ El "tipo" especifica el numero del sprite.
 La variable "cantidad" dice cuantas hay sin escudo y con escudo, en total la suma de ambas posiciones del array.  
   
   
-*************************** WORK IN PROGRESS *************************************************
+
+
+*************************** WORK IN PROGRESS ***************************************
+
+
 	 tipo (n de sprite), giro (0,1,2,3), escudo (t o f) default f, elegible (t o f) default t (puede sacarse del mazo)
 	//para aplicar un giro: pos=[posori+(3*giro)]mod 12	
 		//	ul 	u 	ur 	ru 	r 	rd 	dr 	d 	dl ld  	l 	lu 	c	tipo giro escudo elegible
