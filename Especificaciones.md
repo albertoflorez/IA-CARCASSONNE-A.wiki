@@ -34,7 +34,7 @@ La variable "cantidad" dice cuantas hay sin escudo y con escudo, en total la sum
   
 
 
-*************************** WORK IN PROGRESS ***************************************
+********************** WORK IN PROGRESS **********************
 
 
 	 tipo (n de sprite), giro (0,1,2,3), escudo (t o f) default f, elegible (t o f) default t (puede sacarse del mazo)
