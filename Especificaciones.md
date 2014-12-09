@@ -15,7 +15,8 @@ Se agrupan en función del contenido de la ficha:
 La estructura de datos de la ficha es:  
     
     {  
-        dato: ['c','c','c','f','r','f','f','f','f','f','r','f', 'r'],  
+        dato: ['c','c','c','f','r','f','f','f','f','f','r','f','r'],  
+	pdato: [1 , 1 , 1 , 1 , 1 , 2 , 2 , 2 , 2 , 2 , 1 , 1 , 1 ],    
         tipo: 1,  
         cantidad:[4,0]  
     }
