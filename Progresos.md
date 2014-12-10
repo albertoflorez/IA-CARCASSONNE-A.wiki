@@ -63,6 +63,10 @@ Para el tablero hemos definido las posiciones con coordenadas y hemos decidido q
 
 No hemos hablado todavía de lo de incluir una IA si el jugador se va. Lo consideraremos más adelante, cuando hayamos avanzado.
 
-**Redefinición de Ficha**
-Como consecuencia de hablar con IU y con Pedro en clase hemos llegado a la conclusión de que es necesario definir las fichas con 13 descriptores en vez de con 9 como se dijo con anterioridad, de forma que las esquinas se dividen en dos subceldas.
+**Clase - día 9**
 
+Redefinicion de ficha: Como consecuencia de hablar con IU y con Pedro en clase hemos llegado a la conclusión de que es necesario definir las fichas con 13 descriptores en vez de con 9 como se dijo con anterioridad, de forma que las esquinas se dividen en dos subceldas.
+
+Debatimos sobre las funciones de colocar, girar... seguidor.
+
+Comenzamos a pensar las estructuras de los objetos campo, camino, ciudad y monasterio para poder controlar los propietarios de esas zonas, como van aumentando, como se mezclan, etc... Más adelante nos serviremos de esto para contar los puntos de los jugadores.
