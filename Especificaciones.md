@@ -51,7 +51,7 @@ Donde "pdato", "tipo", "entrada" viene explicado más adelante.
 "giroUI" guardamos cuánto ha girado la ficha el jugador
 "seguidor" guarda el seguidor de haber uno.
 
-### Fichas
+** Fichas **
 
 En esta variable está el numero de tipos diferentes de fichas.
 var tipos=19;
