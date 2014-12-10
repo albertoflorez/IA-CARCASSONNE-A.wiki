@@ -44,11 +44,11 @@ Viene dada por:
         this.seguidor = new Seguidor();
     };
 
-Donde "pdato", "tipo", "entrada" viene explicado más adelante.
+Donde "pdato", "tipo", "dato"(entrada) viene explicado más adelante.
 
 "escudo" establece si en esa ficha hay un escudo en la ciudad.
-"numFicha"
-"giroUI" guardamos cuánto ha girado la ficha el jugador
+"numFicha" es el numero de ficha sacada del mazo
+"giroUI" guardamos cuánto ha girado la ficha IU [NOTA:(no es mismo que usamos nosotros)]
 "seguidor" guarda el seguidor de haber uno.
 
  * **Fichas**
