@@ -1,5 +1,11 @@
 ## Partida
-
+    
+    var Partida = function(idPartida,jugs,numJugs){
+        this.idPartida = idPartida;
+        addPartida(this);
+        this.initialize(jugs,numJugs);
+    }
+    
 Es un objeto que esta compuesto por:
  * un tablero
  * lista de jugadores y puntos
