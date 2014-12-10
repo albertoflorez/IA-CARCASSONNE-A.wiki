@@ -8,7 +8,17 @@ Es un objeto que esta compuesto por:
 -------------------------------------------------------------------------------------------------------
 
 ## Tablero
-
+    
+    var Tablero = function (){
+            //el array estará formado por celdas en el que se almacena (ficha : {es necesario el tipo de la ficha}, pos: {x,y}).
+        this.fichaActual;
+        this.mazo = new Mazo();
+            this.cellSet = [];    
+            this.maxDim = 100;
+            this.posCentral = {x: Math.floor((this.maxDim -1)/2),y: Math.floor((this.maxDim -1)/2)};
+        this.generate();
+    };
+    
 Es un objeto que esta compuesto por:
  * mazo
  * array de fichas no puestas
