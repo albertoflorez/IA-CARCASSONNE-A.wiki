@@ -63,6 +63,16 @@ Para el tablero hemos definido las posiciones con coordenadas y hemos decidido q
 
 No hemos hablado todavía de lo de incluir una IA si el jugador se va. Lo consideraremos más adelante, cuando hayamos avanzado.
 
+**Resumen del proyecto a día 5 Diciembre**
+
+Hemos decidido que el turno es nuestro. Vamos a modelar las partidas mediante objetos "partida" cuya especificación se encuentra en el apartado correspondiente. 
+
+El tablero estará compuesto por:
+ * un mazo de fichas no colocadas
+ * las fichas colocadas 
+ * la ficha que está en juego actualmente
+Esta es la que se puede girar y colocar. A esta ficha también se le va a poder asignar un seguidor.
+
 **Clase - día 9**
 
 Redefinicion de ficha: Como consecuencia de hablar con IU y con Pedro en clase hemos llegado a la conclusión de que es necesario definir las fichas con 13 descriptores en vez de con 9 como se dijo con anterioridad, de forma que las esquinas se dividen en dos subceldas.
