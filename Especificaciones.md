@@ -51,7 +51,7 @@ Donde "pdato", "tipo", "entrada" viene explicado más adelante.
 "giroUI" guardamos cuánto ha girado la ficha el jugador
 "seguidor" guarda el seguidor de haber uno.
 
-**Fichas**
+ * **Fichas**
 
 En esta variable está el numero de tipos diferentes de fichas.
 var tipos=19;
@@ -83,3 +83,17 @@ Donde "dato" recoge el contenido de las divisiones de la ficha:
 El "tipo" especifica el numero del sprite.  
 
 La variable "cantidad" dice cuantas hay sin escudo y con escudo, en total la suma de ambas posiciones del array.  
+
+------------------------------------------------------------------------------------------------------
+
+## Seguidor
+
+Define los atributos del seguidor:
+
+    var Seguidor = function(pos, tipo, idJug){
+        this.posSeguidor = pos | -1;
+        this.tipoSeguidor = tipo | -1;
+        this.idJugSeguidor = idJug | -1;
+    }
+
+Guardamos la posición que ocupa dentro de la ficha, el tipo que tiene y el id del jugador que lo ha colocado
