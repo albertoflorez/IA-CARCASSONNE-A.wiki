@@ -18,7 +18,40 @@ Es un objeto que esta compuesto por:
 
 -------------------------------------------------------------------------------------------------------
 
+## Celda
+
+Relaciona la ficha y la posición que ocupa en el tablero:
+    
+    var Cell = function(ficha,pos){
+        this.ficha = ficha;
+        this.pos = pos;
+    };
+    
+
+-------------------------------------------------------------------------------------------------------
+
 ##  Ficha
+
+Viene dada por:
+
+    function Ficha (tipo, numFicha, escudo, pdato){
+        this.dato=entrada[tipo-1].dato || [];
+        this.pdato=pdato;
+        this.tipo=tipo;
+        this.escudo=escudo ||false; //default false
+        this.numFicha=numFicha; //no default porque sino la ficha madre no toma valor
+        this.giroUI = 0;
+        this.seguidor = new Seguidor();
+    };
+
+Donde "pdato", "tipo", "entrada" viene explicado más adelante.
+
+"escudo" establece si en esa ficha hay un escudo en la ciudad.
+"numFicha"
+"giroUI" guardamos cuánto ha girado la ficha el jugador
+"seguidor" guarda el seguidor de haber uno.
+
+### Fichas
 
 En esta variable está el numero de tipos diferentes de fichas.
 var tipos=19;
