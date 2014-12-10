@@ -47,8 +47,9 @@ Viene dada por:
 Donde "pdato", "tipo", "dato"(entrada) viene explicado más adelante.
 
 "escudo" establece si en esa ficha hay un escudo en la ciudad.
-"numFicha" es el numero de ficha sacada del mazo
-"giroUI" guardamos cuánto ha girado la ficha IU [NOTA:(no es mismo que usamos nosotros)]
+"numFicha" es el id para saber que ficha es.
+"giroUI" guardamos cuánto ha girado la ficha IU, sirve para que si hay que devolvérsela en algún momento, podamos decirles con que giro pintan el sprite correspondiente.
+ * NOTA: nosotros ya la guardamos girada.
 "seguidor" guarda el seguidor de haber uno.
 
  * **Fichas**
