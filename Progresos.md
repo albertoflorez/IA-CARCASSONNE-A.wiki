@@ -62,3 +62,7 @@ Nosotros deberemos implementar un objeto tablero o algo similar que se actualice
 Para el tablero hemos definido las posiciones con coordenadas y hemos decidido que el ancho de cada pieza será una unidad para que IU solo tenga que multiplicar por el ancho y alto a la escala deseada para pintarlo en el canvas. Es necesario que ellos al hablarnos de posiciones nos hablen con nuestro sistema de referencia para así nosotros no equivocarnos en la lógica (Indispensable para conocer las posibles posiciones de una pieza en el tablero).
 
 No hemos hablado todavía de lo de incluir una IA si el jugador se va. Lo consideraremos más adelante, cuando hayamos avanzado.
+
+**Redefinición de Ficha**
+Como consecuencia de hablar con IU y con Pedro en clase hemos llegado a la conclusión de que es necesario definir las fichas con 13 descriptores en vez de con 9 como se dijo con anterioridad, de forma que las esquinas se dividen en dos subceldas.
+
