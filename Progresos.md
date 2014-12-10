@@ -89,7 +89,7 @@ Comenzamos a pensar las estructuras de los objetos campo, camino, ciudad y monas
 
 **Clase - día 10**
 
-Hablamos con Plataforma sobre cómo vamos a gestionar el inicio y el final de partida. Acordamos que se hará a través de APIs para no toquetear bases de datos ajenas.
+Hablamos con Plataforma sobre cómo vamos a gestionar el inicio y el final de partida. Acordamos que se hará a través de APIs para no acceder a bases de datos ajenas.
 Trabajamos sobre la colocación de la ficha y los seguidores en el tablero para conseguir un mínimo de jugabilidad.
 Envolvemos con meteor los metodos para ir definiendo la interfaz de IU. Realizamos modificaciones diversas para corregir errores de planteamiento.
 Completamos diversas áreas de la wiki.
