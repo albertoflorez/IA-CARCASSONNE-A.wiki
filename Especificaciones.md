@@ -1,4 +1,24 @@
-# Ficha
+## Partida
+
+Es un objeto que esta compuesto por:
+ * un tablero
+ * lista de jugadores y puntos
+ * turno actual 
+
+-------------------------------------------------------------------------------------------------------
+
+## Tablero
+
+Es un objeto que esta compuesto por:
+ * mazo
+ * array de fichas no puestas
+ * array de celdas con:
+    * las fichas puestas 
+    * posición de estas fichas
+
+-------------------------------------------------------------------------------------------------------
+
+##  Ficha
 
 En esta variable está el numero de tipos diferentes de fichas.
 var tipos=19;
