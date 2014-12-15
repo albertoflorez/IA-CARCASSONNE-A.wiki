@@ -77,7 +77,7 @@ Esta es la que se puede girar y colocar. A esta ficha también se le va a poder 
 
 -------------------------------------------------------------------------------------------------------
 
-**Clase - día 9**
+**Clase - día 9-dic-2014**
 
 Redefinicion de ficha: Como consecuencia de hablar con IU y con Pedro en clase hemos llegado a la conclusión de que es necesario definir las fichas con 13 descriptores en vez de con 9 como se dijo con anterioridad, de forma que las esquinas se dividen en dos subceldas.
 
@@ -87,7 +87,7 @@ Comenzamos a pensar las estructuras de los objetos campo, camino, ciudad y monas
 
 -------------------------------------------------------------------------------------------------------
 
-**Clase - día 10**
+**Clase - día 10-dic-2014**
 
 Hablamos con Plataforma sobre cómo vamos a gestionar el inicio y el final de partida. Acordamos que se hará a través de APIs para no acceder a bases de datos ajenas.
 Trabajamos sobre la colocación de la ficha y los seguidores en el tablero para conseguir un mínimo de jugabilidad.
@@ -96,7 +96,8 @@ Completamos diversas áreas de la wiki.
 
 -------------------------------------------------------------------------------------------------------
 
-**día 15**
+**día 15-dic-2014**
+
 En base a lo hablado con IU hemos tomado ciertas decisiones con respecto a algunas tareas que teniamos en pivotaltracker. Hemos decidido que al menos por el momento la reactividad que permita que todos los jugadores vean la ficha actual girandose no nos pertenece y por tanto no debemos encargarnos de ello.
 Por otro lado hemos revisado las fichas y las fichas que tienen escudo sólo tienen una ciudad, por tanto no necesitamos añadir nada a nuestra estructura de datos para saber en que ciudad se encuentra el escudo.
 
