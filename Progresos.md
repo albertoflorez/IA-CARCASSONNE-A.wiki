@@ -96,8 +96,10 @@ Completamos diversas áreas de la wiki.
 
 -------------------------------------------------------------------------------------------------------
 
-**día 15-dic-2014**
+**Avances día 15-dic-2014**
 
 En base a lo hablado con IU hemos tomado ciertas decisiones con respecto a algunas tareas que teniamos en pivotaltracker. Hemos decidido que al menos por el momento la reactividad que permita que todos los jugadores vean la ficha actual girandose no nos pertenece y por tanto no debemos encargarnos de ello.
 Por otro lado hemos revisado las fichas y las fichas que tienen escudo sólo tienen una ciudad, por tanto no necesitamos añadir nada a nuestra estructura de datos para saber en que ciudad se encuentra el escudo.
+
+working
 
