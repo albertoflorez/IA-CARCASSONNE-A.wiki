@@ -103,7 +103,7 @@ Por otro lado hemos revisado las fichas y las fichas que tienen escudo sólo tie
 
 -------------------------------------------------------------------------------------------------------
 
-**Reunión 12 diciembre**
+**Reunión 12 enero**
 
 Nos hemos reunido con IU y PL para hablar de cómo va el desarrollo del juego y comenzar a solucionar problemas de integración.
 Con PL hemos hablado de cómo devolver el estado final de la partida y puntuaciones y, debido a lo sencillo de su implementación, hemos acordado hablarlo más adelante.
