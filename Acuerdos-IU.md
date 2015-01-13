@@ -13,7 +13,7 @@ Acordado que nos pasarán la posición de la subcasilla en la que se pretende co
 
 ### Turno
 Acordamos que nos darán una Api para que, al acabar el turno, les llamemos y gestionen el cambio del jugador activo en lugar de acceder a su colección  
-**actualizacion** -->  Van a hacer una base de datos para controlar el turno.
+**actualización** -->  Van a hacer una base de datos para controlar el turno.
 
 ### Dinámica del turno
 Acordado que cuando se llama a ponerFicha, si la ficha se puede poner en la posición especificada se devuelve true y se guarda automáticamente la ficha (se queda colocada). Y en el caso de que no se pueda colocar se devuelve false, quedando se su parte el volver a llamarnos con otra posición para intentar insertar la ficha.
