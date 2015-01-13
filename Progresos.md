@@ -101,5 +101,13 @@ Completamos diversas áreas de la wiki.
 En base a lo hablado con IU hemos tomado ciertas decisiones con respecto a algunas tareas que teniamos en pivotaltracker. Hemos decidido que al menos por el momento la reactividad que permita que todos los jugadores vean la ficha actual girandose no nos pertenece y por tanto no debemos encargarnos de ello.
 Por otro lado hemos revisado las fichas y las fichas que tienen escudo sólo tienen una ciudad, por tanto no necesitamos añadir nada a nuestra estructura de datos para saber en que ciudad se encuentra el escudo.
 
-working
+-------------------------------------------------------------------------------------------------------
 
+**Reunión 12 diciembre**
+
+Nos hemos reunido con IU y PL para hablar de cómo va el desarrollo del juego y comenzar a solucionar problemas de integración.
+Con PL hemos hablado de cómo devolver el estado final de la partida y puntuaciones y, debido a lo sencillo de su implementación, hemos acordado hablarlo más adelante.
+Con IU hemos observado que aun les faltan cosas por hacer para poder integrarlo, por lo que aun no está definido del todo qué se necesita. Quieren que nosotros les llamemos para comenzar la partida y que notros mantengamos el control de puntos y seguidores. 
+
+
+* * * WORK IN PROGRESS * * *
