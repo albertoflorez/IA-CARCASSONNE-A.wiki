@@ -12,7 +12,7 @@ Acordamos trabajar de forma que la comunicación se realice definiendo la posici
 Acordado que nos pasarán la posición de la subcasilla en la que se pretende colocar el seguidor correspondiente a la ficha ya girada (en caso de que la ficha se haya girado).
 
 ### Turno
-Acordamos que nos darán una Api para que, al acabar el turno, les llamemos y gestionen el cambio del jugador activo en lugar de acceder a su colección
+Acordamos que nos darán una Api para que, al acabar el turno, les llamemos y gestionen el cambio del jugador activo en lugar de acceder a su colección  
 ** actualizacion** -->  Van a hacer una base de datos para controlar el turno.
 
 ### Dinámica del turno
