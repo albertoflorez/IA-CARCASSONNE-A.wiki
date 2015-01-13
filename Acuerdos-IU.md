@@ -1,8 +1,8 @@
 ### Ficha
 Tenemos que comunicarnos para que funcione la aplicación:
--Tipo de la ficha
--Si está o no girada (y cuanto)
--Si tiene escudo
+- Tipo de la ficha
+- Si está o no girada (y cuanto)
+- Si tiene escudo
 
 ### Tablero
 Acordamos trabajar de forma que la comunicación se realice definiendo la posición que ocupa una ficha de acuerdo a un X y una Y, correspondientes al id de la celda que ocupa la ficha en cuestión (NO es la posición relativa del canvas).
