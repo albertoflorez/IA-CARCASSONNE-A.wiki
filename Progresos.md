@@ -109,5 +109,17 @@ Nos hemos reunido con IU y PL para hablar de cómo va el desarrollo del juego y 
 Con PL hemos hablado de cómo devolver el estado final de la partida y puntuaciones y, debido a lo sencillo de su implementación, hemos acordado hablarlo más adelante.
 Con IU hemos observado que aun les faltan cosas por hacer para poder integrarlo, por lo que aun no está definido del todo qué se necesita. Quieren que nosotros les llamemos para comenzar la partida y que notros mantengamos el control de puntos y seguidores. 
 
+-------------------------------------------------------------------------------------------------------
+
+**Reunión 12 enero**
+
+Nos reunimos con Pedro para hablar de lo que nos falta. Hemos concluido que:  
+* PL nos llama para iniciar partida
+* Cuando iniciamos la partida llamamos a IU para que arranque
+* Al finalizar la partida llamamos a PL para darles info de puntos, etc.
+* También llamamos a IU para avisarles del fin de la partida.  
+Necesitamos acordar con IU cómo avisarles cuando se quitan los seguidores, cuando darles los puntos a los jugadores, etc..., y sobre todo como hacer que el jugador IA les dé esa información.  
+No es urgente, pero hay que modificar la forma de contar ciudades y caminos si los caminos son circulares puesto que no siguen las reglas del juego.
+
 
 * * * WORK IN PROGRESS * * *
