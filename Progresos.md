@@ -122,4 +122,4 @@ Necesitamos acordar con IU cómo avisarles cuando se quitan los seguidores, cuan
 No es urgente, pero hay que modificar la forma de contar ciudades y caminos si los caminos son circulares puesto que no siguen las reglas del juego.  
 
 
-* * * WORK IN PROGRESS * * *
+    * * * WORK IN PROGRESS * * *
