@@ -181,10 +181,11 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.puntos = 0;
         this.numSeguidores = 7;
     }
-
+  
 * En caso de que el jugador no sea humano, se crea un jugador máquina IAPlayer con la siguiente estructura:  
-    var IAPlayer = function(idIA){
-        this.super = Jugador;
-        this.super (idIA);
-        this.finish = false;
-    }
+
+     var IAPlayer = function(idIA){
+         this.super = Jugador;
+         this.super (idIA);
+         this.finish = false;
+     }
