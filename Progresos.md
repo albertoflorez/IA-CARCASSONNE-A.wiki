@@ -111,7 +111,7 @@ Con IU hemos observado que aun les faltan cosas por hacer para poder integrarlo,
 
 -------------------------------------------------------------------------------------------------------
 
-**Reunión 12 enero**
+**Reunión 14 enero**
 
 Nos reunimos con Pedro para hablar de lo que nos falta. Hemos concluido que:  
 * PL nos llama para iniciar partida
