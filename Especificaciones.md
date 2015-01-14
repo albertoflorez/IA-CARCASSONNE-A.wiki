@@ -115,3 +115,77 @@ Define los atributos del seguidor:
     }
 
 Guardamos la posición que ocupa dentro de la ficha, el tipo que tiene y el id del jugador que lo ha colocado
+
+------------------------------------------------------------------------------------------------------
+
+## Areas
+
+A continuación se detallan las estructuras de cada área. 
+Cuando se añade una ficha perteneciente a un área existente, se inserta el pdato (identificador único de la zona de esta ficha) en el array content del área existente
+Cuando se fusionan áreas se unen las propiedades content, propietarios, seguidores, etc... de cada una, además de las especificas de cada área particular, dejando una única área con toda la información.
+
+### Campo
+
+    var Campo = function(idCampo){
+        this.id = idCampo;
+        this.content = []; //contiene los componentes de pdata de las fichas que lo forman
+        this.propietarios = [];
+        this.ciudadesIncluidas = [];
+    }
+
+
+### Ciudad
+
+    var Ciudad = function(idCiudad,tieneEscudo){
+        this.id = idCiudad;
+        this.content = []; //contiene los componentes de pdata de las fichas que lo forman
+        this.idFichas = [];
+        this.isClosed = false;
+        this.seguidores = [];
+        this.numEscudos = 0;
+        if (tieneEscudo) this.numEscudos++;
+        this.ladosLibres = 0;
+        this.camposAdyacentes = [];
+    }
+
+### Camino
+
+    var Camino = function(idCamino){
+        this.id = idCamino;
+        this.content = []; //contiene los componentes de pdato de las fichas que lo forman
+        this.idFichas = [];
+        this.ladosLibres = 0;
+        this.isClosed = false;
+        this.seguidores = [];
+    }
+
+
+### Monasterio
+
+    var Monasterio = function(idMonasterio,pos){
+        this.id = idMonasterio;
+        this.isClosed = false;
+        this.setPosAdyacentes(pos);
+    }
+
+
+
+## Jugador
+
+    var Jugador = function(idJugador){
+        this.idJugador = idJugador;
+        this.campos = [];
+        this.ciudades = [];
+        this.caminos = [];
+        this.monasterios = [];
+        this.puntos = 0;
+        this.numSeguidores = 7;
+    }
+
+* En caso de que el jugador no sea humano, se crea un jugador máquina IAPlayer con la siguiente estructura:
+
+    var IAPlayer = function(idIA){
+        this.super = Jugador;
+        this.super (idIA);
+        this.finish = false;
+    }
