@@ -117,7 +117,8 @@ Nos reunimos con Pedro para hablar de lo que nos falta. Hemos concluido que:
 * PL nos llama para iniciar partida
 * Cuando iniciamos la partida llamamos a IU para que arranque
 * Al finalizar la partida llamamos a PL para darles info de puntos, etc.
-* También llamamos a IU para avisarles del fin de la partida.  
+* También llamamos a IU para avisarles del fin de la partida.
+
 Necesitamos acordar con IU cómo avisarles cuando se quitan los seguidores, cuando darles los puntos a los jugadores, etc..., y sobre todo como hacer que el jugador IA les dé esa información.  
 No es urgente, pero hay que modificar la forma de contar ciudades y caminos si los caminos son circulares puesto que no siguen las reglas del juego.  
 
