@@ -7,3 +7,7 @@ Cuando comience el juego, momento en el que nosotros necesitamos crear una "part
 
 **Acuerdos 12-enero**  
 Al acabar la partida les tenemos que avisar de alguna forma, aun no sabemos si a través de API o tocando su base de datos.
+
+**Acuerdos 14-enero** 
+Al inicio nos pasan un objeto, aun a definir, del que extraemos la informacion que nos haga falta.
+Al acabar les llamamos pasandoles el mismo objeto, en el que esta la informacion actualizada.
