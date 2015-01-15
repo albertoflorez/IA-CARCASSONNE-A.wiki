@@ -131,6 +131,8 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.content = []; //contiene los componentes de pdata de las fichas que lo forman
         this.propietarios = [];
         this.ciudadesIncluidas = [];
+        this.seguidores = [];
+        this.propSeguidores = [];
     }
 
 
@@ -142,10 +144,11 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.idFichas = [];
         this.isClosed = false;
         this.seguidores = [];
-        this.numEscudos = 0;
+	this.propSeguidores = [];
+	this.numEscudos = 0;
         if (tieneEscudo) this.numEscudos++;
         this.ladosLibres = 0;
-        this.camposAdyacentes = [];
+	this.camposAdyacentes = [];
     }
 
 ### Camino
@@ -153,10 +156,11 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
     var Camino = function(idCamino){
         this.id = idCamino;
         this.content = []; //contiene los componentes de pdato de las fichas que lo forman
-        this.idFichas = [];
+	this.idFichas = [];
         this.ladosLibres = 0;
         this.isClosed = false;
-        this.seguidores = [];
+        this.seguidores = []; 
+	this.propSeguidores = [];
     }
 
 
@@ -165,10 +169,12 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
     var Monasterio = function(idMonasterio,pos){
         this.id = idMonasterio;
         this.isClosed = false;
-        this.setPosAdyacentes(pos);
+	this.setPosAdyacentes(pos);
+	this.seguidores = [];
+	this.propSeguidores = [];
     }
 
-
+------------------------------------------------------------------------------------------------------
 
 ## Jugador
 
@@ -189,3 +195,20 @@ En caso de que el jugador no sea humano, se crea un jugador máquina IAPlayer co
          this.super (idIA);
          this.finish = false;
      }
+
+------------------------------------------------------------------------------------------------------
+
+## Objeto Resumen
+
+Este objeto lo usamos para guardar la información que debemos enviar a IU:
+
+    var ObjetoResumen = function(){
+	this.arrayResumenJugs = [];
+	this.idSiguienteJug;
+	this.arraySeguidoresQuitar = [];
+    }
+
+* idSiguienteJug corresponde al id del jugador que tiene el turno próximo.
+* arraySeguidoresQuitar tiene las posiciones de las fichas donde hay seguidores que quitar en este turno
+* arrayResumenJugs tiene la información de los jugadores de la partida en este turno. Se compone de objetos:  {nombre: ---, puntos: ---, numSeguidores: ---}
+
