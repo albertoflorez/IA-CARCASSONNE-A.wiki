@@ -14,4 +14,8 @@
     }
     
 
+    finalizarPartida: function(id_partida){ 
+      	return [ {nombre, puntos}, ... ];
+    }
+
 *** WORK IN PROGRESS ***
