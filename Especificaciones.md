@@ -15,15 +15,17 @@ Es un objeto que esta compuesto por:
 
 ## Tablero
     
-    var Tablero = function (){
-            //el array estará formado por celdas en el que se almacena (ficha : {es necesario el tipo de la ficha}, pos: {x,y}).
+    var Tablero = function (partida){
+	//el array estará formado por celdas en el que se almacena (ficha : {es necesario el tipo de la ficha}, pos: {x,y}).
+        this.partida = partida; 
         this.fichaActual;
         this.mazo = new Mazo();
-            this.cellSet = [];    
-            this.maxDim = 100;
-            this.posCentral = {x: Math.floor((this.maxDim -1)/2),y: Math.floor((this.maxDim -1)/2)};
+	this.cellSet = [];    
+	this.maxDim = 100;
+	this.posCentral = {x: (this.maxDim /2),y: (this.maxDim /2)};
         this.generate();
-    };
+	this.objetoResumen;
+};
     
 Es un objeto que esta compuesto por:
  * mazo
@@ -108,10 +110,10 @@ La variable "cantidad" dice cuantas hay sin escudo y con escudo, en total la sum
 
 Define los atributos del seguidor:
 
-    var Seguidor = function(pos, tipo, idJug){
-        this.posSeguidor = pos | -1;
-        this.tipoSeguidor = tipo | -1;
-        this.idJugSeguidor = idJug | -1;
+    var Seguidor = function(pos, idJug, numFicha){
+	this.posSeguidor = pos;
+	this.idJugador = idJug;
+	this.numFicha = numFicha;
     }
 
 Guardamos la posición que ocupa dentro de la ficha, el tipo que tiene y el id del jugador que lo ha colocado
@@ -131,10 +133,11 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.content = []; //contiene los componentes de pdata de las fichas que lo forman
         this.propietarios = [];
         this.ciudadesIncluidas = [];
-        this.seguidores = [];
-        this.propSeguidores = [];
+	this.seguidores = [];
+	this.propSeguidores = [];
+	this.isClosed = false;
+	this.jugsConPuntos = [];
     }
-
 
 ### Ciudad
 
@@ -169,16 +172,17 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
     var Monasterio = function(idMonasterio,pos){
         this.id = idMonasterio;
         this.isClosed = false;
-	this.setPosAdyacentes(pos);
+        this.setPosAdyacentes(pos);
 	this.seguidores = [];
 	this.propSeguidores = [];
+	this.numFichas = 1;
     }
 
 ------------------------------------------------------------------------------------------------------
 
 ## Jugador
 
-    var Jugador = function(idJugador){
+    var Jugador = function(idJugador, nombreJugador){
         this.idJugador = idJugador;
         this.campos = [];
         this.ciudades = [];
@@ -186,6 +190,8 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.monasterios = [];
         this.puntos = 0;
         this.numSeguidores = 7;
+	this.nombre = nombreJugador;
+	this.ciudadesIncluidas = [];
     }
   
 En caso de que el jugador no sea humano, se crea un jugador máquina IAPlayer con la siguiente estructura:  
@@ -212,3 +218,14 @@ Este objeto lo usamos para guardar la información que debemos enviar a IU:
 * arraySeguidoresQuitar tiene las posiciones de las fichas donde hay seguidores que quitar en este turno
 * arrayResumenJugs tiene la información de los jugadores de la partida en este turno. Se compone de objetos:  {nombre: ---, puntos: ---, numSeguidores: ---}
 
+------------------------------------------------------------------------------------------------------
+
+## Objeto Resumen IA
+
+Este objeto lo usamos para guardar la información de los jugadores máquina:
+
+    var ObjetoResumenIA = function(){
+	this.fichaPuesta = [];
+    }
+
+Este método hereda de objetoResumen, con lo que tiene sus mismos atributos, además de el de fichaPuesta. Este especifica la ficha que ha puesto la IA.
