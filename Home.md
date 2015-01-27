@@ -15,3 +15,7 @@ Este repositorio forma parte de un proyecto mayor, en el cual están incluidos e
   * [Plataforma](https://github.com/alexeal90/masav-plataforma-ISI)
   * [Intefaz de Usuario](https://github.com/adrianvinuelas/IU-PEAR)
 
+## Juego completo:
+En este repositorio se juntan las 3 fuentes para conseguir la página web con los juegos y crear una plataforma jugable y completa:
+  * [Plataforma conjunta](https://github.com/kivenoliva/Carcassone)
+
