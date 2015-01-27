@@ -10,8 +10,10 @@
     
 
     ponerSeguidor: function(id_partida, posSeguidor, idJugador){
-        return [boolean, [ campos objeto resumen ] ];
+        return [boolean, [ objetoResumen,  objetoResumenIA1 , ... ] ];
     }
+
+Los resumenes de IA solo si hay IA y tantos como IAs haya. Si uno de los objetos tiene el id del siguiente jugador como null se finaliza la partida.
     
 
     finalizarPartida: function(id_partida){ 
