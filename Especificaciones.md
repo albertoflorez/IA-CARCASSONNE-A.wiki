@@ -20,12 +20,12 @@ Es un objeto que esta compuesto por:
         this.partida = partida; 
         this.fichaActual;
         this.mazo = new Mazo();
-	this.cellSet = [];    
-	this.maxDim = 100;
-	this.posCentral = {x: (this.maxDim /2),y: (this.maxDim /2)};
+        this.cellSet = [];    
+        this.maxDim = 100;
+        this.posCentral = {x: (this.maxDim /2),y: (this.maxDim /2)};
         this.generate();
-	this.objetoResumen;
-};
+        this.objetoResumen;
+    };
     
 Es un objeto que esta compuesto por:
  * mazo
@@ -111,9 +111,9 @@ La variable "cantidad" dice cuantas hay sin escudo y con escudo, en total la sum
 Define los atributos del seguidor:
 
     var Seguidor = function(pos, idJug, numFicha){
-	this.posSeguidor = pos;
-	this.idJugador = idJug;
-	this.numFicha = numFicha;
+        this.posSeguidor = pos;
+        this.idJugador = idJug;
+        this.numFicha = numFicha;
     }
 
 Guardamos la posición que ocupa dentro de la ficha, el tipo que tiene y el id del jugador que lo ha colocado
@@ -133,10 +133,10 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.content = []; //contiene los componentes de pdata de las fichas que lo forman
         this.propietarios = [];
         this.ciudadesIncluidas = [];
-	this.seguidores = [];
-	this.propSeguidores = [];
-	this.isClosed = false;
-	this.jugsConPuntos = [];
+        this.seguidores = [];
+        this.propSeguidores = [];
+        this.isClosed = false;
+        this.jugsConPuntos = [];
     }
 
 ### Ciudad
@@ -147,11 +147,11 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.idFichas = [];
         this.isClosed = false;
         this.seguidores = [];
-	this.propSeguidores = [];
-	this.numEscudos = 0;
+        this.propSeguidores = [];
+        this.numEscudos = 0;
         if (tieneEscudo) this.numEscudos++;
         this.ladosLibres = 0;
-	this.camposAdyacentes = [];
+        this.camposAdyacentes = [];
     }
 
 ### Camino
@@ -159,11 +159,11 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
     var Camino = function(idCamino){
         this.id = idCamino;
         this.content = []; //contiene los componentes de pdato de las fichas que lo forman
-	this.idFichas = [];
+        this.idFichas = [];
         this.ladosLibres = 0;
         this.isClosed = false;
         this.seguidores = []; 
-	this.propSeguidores = [];
+        this.propSeguidores = [];
     }
 
 
@@ -173,9 +173,9 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.id = idMonasterio;
         this.isClosed = false;
         this.setPosAdyacentes(pos);
-	this.seguidores = [];
-	this.propSeguidores = [];
-	this.numFichas = 1;
+        this.seguidores = [];
+        this.propSeguidores = [];
+        this.numFichas = 1;
     }
 
 ------------------------------------------------------------------------------------------------------
@@ -190,8 +190,8 @@ Cuando se fusionan áreas se unen las propiedades content, propietarios, seguido
         this.monasterios = [];
         this.puntos = 0;
         this.numSeguidores = 7;
-	this.nombre = nombreJugador;
-	this.ciudadesIncluidas = [];
+        this.nombre = nombreJugador;
+        this.ciudadesIncluidas = [];
     }
   
 En caso de que el jugador no sea humano, se crea un jugador máquina IAPlayer con la siguiente estructura:  
@@ -209,9 +209,9 @@ En caso de que el jugador no sea humano, se crea un jugador máquina IAPlayer co
 Este objeto lo usamos para guardar la información que debemos enviar a IU:
 
     var ObjetoResumen = function(){
-	this.arrayResumenJugs = [];
-	this.idSiguienteJug;
-	this.arraySeguidoresQuitar = [];
+        this.arrayResumenJugs = [];
+        this.idSiguienteJug;
+        this.arraySeguidoresQuitar = [];
     }
 
 * idSiguienteJug corresponde al id del jugador que tiene el turno próximo.
@@ -225,7 +225,7 @@ Este objeto lo usamos para guardar la información que debemos enviar a IU:
 Este objeto lo usamos para guardar la información de los jugadores máquina:
 
     var ObjetoResumenIA = function(){
-	this.fichaPuesta = [];
+        this.fichaPuesta = [];
     }
 
 Este método hereda de objetoResumen, con lo que tiene sus mismos atributos, además de el de fichaPuesta. Este especifica la ficha que ha puesto la IA.
